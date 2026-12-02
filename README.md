@@ -29,6 +29,14 @@ O plugin requer Claude Code 2.1.142 ou posterior. Em versões anteriores, instal
 npx skills add spirla/humanize --global --agent codex
 ```
 
+No Codex, copie também o papel de [examples/codex-agents/revisor-de-prosa.toml](examples/codex-agents/revisor-de-prosa.toml) para `~/.codex/agents/` se quiser a revisão em agente próprio.
+
+### Antigravity
+
+```sh
+npx skills add spirla/humanize --global --agent antigravity
+```
+
 ### pi
 
 ```sh
@@ -64,6 +72,19 @@ Revise este texto em português brasileiro com o Humanizer:
 - **Etapa final de outra tarefa.** Todo texto entregue como produto de um projeto passa pela revisão antes da entrega. A skill devolve só o texto final.
 
 Para calibrar a voz, forneça dois ou três parágrafos de sua autoria e indique qual trecho é a amostra. A skill acompanha escolhas de léxico, ritmo, aberturas, pontuação e transições.
+
+## Modelo de cada ambiente
+
+A revisão de prosa é trabalho de leitura atenta e pouca invenção, e roda bem em modelo forte com esforço baixo. Quando outra skill a aciona como etapa final e o ambiente permite delegar, ela vai para um agente próprio:
+
+| Ambiente | Modelo | Como |
+|---|---|---|
+| Claude Code | Opus 5.5, esforço baixo | Agente `humanizer:revisor-de-prosa`, que vem no plugin. |
+| Codex | GPT-6.1 Sol, esforço médio | Papel `revisor-de-prosa`, copiado de `examples/codex-agents/`. |
+| Antigravity | Gemini 4 Hydrogen, esforço baixo | Worker do `swarm` criado com o modelo `Gemini 4 Hydrogen (Low)`. |
+| Outros | modelo da conversa | A revisão roda na própria conversa. |
+
+Chamada direto por você, a skill roda na conversa, no modelo que estiver selecionado. O que você escrever no `AGENTS.md`, no `CLAUDE.md` ou no pedido prevalece sobre a tabela.
 
 ## Livros e apostilas
 
@@ -172,4 +193,4 @@ Três regras valem em toda revisão. “Crucial”, “em conclusão” e “em 
 
 O catálogo original é de [blader/humanizer](https://github.com/blader/humanizer) e se baseia em [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), mantido pelo [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup). Os exemplos deste fork foram escritos em português brasileiro.
 
-Consulte o [histórico de versões](CHANGELOG.md) e a [licença MIT](LICENSE).
+Consulte o [histórico de versões](CHANGELOG.md). A licença é a [MIT](LICENSE), a mesma do projeto original: uso, cópia e alteração livres, com a manutenção do aviso de direitos.

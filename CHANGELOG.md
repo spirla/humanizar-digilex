@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.4.0
+
+A skill indica o modelo da revisão em agente próprio: Opus 5.5 com esforço baixo no Claude Code, GPT-6.1 Sol com esforço médio no Codex e Gemini 4 Hydrogen com esforço baixo no Antigravity. O pacote traz o agente `revisor-de-prosa` do Claude Code e um papel de exemplo para o Codex. O README explica a instalação e o uso em cada ambiente.
+
 ## 4.3.3
 
 O diagnóstico também localiza séries em que os parágrafos alternam “a”, “o”, “as” e “os”. A conferência compara a função dos parágrafos, inclusive antes e depois de uma citação.

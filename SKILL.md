@@ -8,7 +8,7 @@ description: |
   Use também como etapa final de todo texto entregue como produto de um projeto.
 license: MIT
 metadata:
-  version: "4.3.3"
+  version: "4.4.0"
 ---
 
 # Humanizer em português brasileiro
@@ -68,6 +68,10 @@ Texto claro conserva o registro do gênero. A palavra precisa fica, ainda que cu
 - **Texto colado.** Entregue o rascunho, uma avaliação breve dos padrões que ainda aparecem e a versão final.
 - **Arquivo.** Leia a versão atual do arquivo inteiro, inclusive se você a escreveu nesta sessão. Leia arquivos longos em partes até cobrir todas as seções. Grave só a versão final da prosa solicitada. Preserve citações literais, blocos e trechos de código, comandos, caminhos, metadados, dados e destinos de links. Informe quantas seções foram revisadas e indique as que ficaram de fora. Identifique a revisão como parcial quando for o caso.
 - **Etapa final de outra tarefa.** Todo texto entregue como produto de um projeto passa por esta revisão antes da entrega, seja documento, peça, capítulo, artigo, página, PR ou mensagem de commit. Leia o texto inteiro e aplique o percurso correspondente à extensão e ao formato pedidos. Devolva somente o texto final. A regra mais específica do projeto ou do gênero prevalece no que for próprio dela, como as fórmulas fixas de um modelo.
+
+### Modelo
+
+Em agente próprio, a revisão usa Opus 5.5 com esforço baixo no Claude Code, GPT-6.1 Sol com esforço médio no Codex e Gemini 4 Hydrogen com esforço baixo no Antigravity. Nos demais ambientes, roda na conversa. A instrução do usuário prevalece.
 
 ## A. Frases que anunciam em vez de dizer
 
