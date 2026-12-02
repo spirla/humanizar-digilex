@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.5.0
+
+O plugin e o repositório passam a se chamar `humanizar-digilex` (`spirla/humanizar-digilex`). A skill continua `humanizer`, e o agente do Claude Code passa a `humanizar-digilex:revisor-de-prosa`. Quem tinha o plugin `humanizer` instalado remove o antigo e instala o novo.
+
 ## 4.4.0
 
 A skill indica o modelo da revisão em agente próprio: Opus 5.5 com esforço baixo no Claude Code, GPT-6.1 Sol com esforço médio no Codex e Gemini 4 Hydrogen com esforço baixo no Antigravity. O pacote traz o agente `revisor-de-prosa` do Claude Code e um papel de exemplo para o Codex. O README explica a instalação e o uso em cada ambiente.

@@ -3,7 +3,7 @@
   "private": true,
   "description": "Corrige a prosa em português brasileiro com a menor alteração que resolva o problema por completo.",
   "license": "MIT",
-  "repository": "github:spirla/humanize",
+  "repository": "github:spirla/humanizar-digilex",
   "keywords": ["pi-package"],
   "pi": {
     "skills": ["./"]

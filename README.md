@@ -17,16 +17,16 @@ Este fork adapta a [versão v4.0.0 do Humanizer de blader](https://github.com/bl
 ### Claude Code
 
 ```text
-/plugin marketplace add spirla/humanize
-/plugin install humanizer@humanizer
+/plugin marketplace add spirla/humanizar-digilex
+/plugin install humanizar-digilex@humanizar-digilex
 ```
 
-O plugin requer Claude Code 2.1.142 ou posterior. Em versões anteriores, instale a skill com `npx skills add spirla/humanize --global --agent claude-code`.
+O plugin requer Claude Code 2.1.142 ou posterior. Em versões anteriores, instale a skill com `npx skills add spirla/humanizar-digilex --global --agent claude-code`.
 
 ### Codex
 
 ```sh
-npx skills add spirla/humanize --global --agent codex
+npx skills add spirla/humanizar-digilex --global --agent codex
 ```
 
 No Codex, copie também o papel de [examples/codex-agents/revisor-de-prosa.toml](examples/codex-agents/revisor-de-prosa.toml) para `~/.codex/agents/` se quiser a revisão em agente próprio.
@@ -34,25 +34,25 @@ No Codex, copie também o papel de [examples/codex-agents/revisor-de-prosa.toml]
 ### Antigravity
 
 ```sh
-npx skills add spirla/humanize --global --agent antigravity
+npx skills add spirla/humanizar-digilex --global --agent antigravity
 ```
 
 ### pi
 
 ```sh
-pi install git:github.com/spirla/humanize
+pi install git:github.com/spirla/humanizar-digilex
 ```
 
 Use `-l` para instalar somente no projeto atual. `pi update --extensions` atualiza a instalação.
 
 ### Claude.ai e Claude Desktop
 
-Importe nas configurações de skills um ZIP com a pasta `humanizer/`, contendo `SKILL.md`, `fases/` e `scripts/fluxo.py`. O [pacote da versão](https://github.com/spirla/humanize/releases/latest) já tem essa estrutura.
+Importe nas configurações de skills um ZIP com a pasta `humanizer/`, contendo `SKILL.md`, `fases/` e `scripts/fluxo.py`. O [pacote da versão](https://github.com/spirla/humanizar-digilex/releases/latest) já tem essa estrutura.
 
 ### Outros agentes
 
 ```sh
-npx skills add spirla/humanize --global --agent '*'
+npx skills add spirla/humanizar-digilex --global --agent '*'
 ```
 
 Remova `--global` para instalar apenas no projeto atual. Se o instalador não reconhecer o agente, copie `SKILL.md`, `fases/` e `scripts/fluxo.py` para a pasta `humanizer/` do agente.
@@ -79,7 +79,7 @@ A revisão de prosa é trabalho de leitura atenta e pouca invenção, e roda bem
 
 | Ambiente | Modelo | Como |
 |---|---|---|
-| Claude Code | Opus 5.5, esforço baixo | Agente `humanizer:revisor-de-prosa`, que vem no plugin. |
+| Claude Code | Opus 5.5, esforço baixo | Agente `humanizar-digilex:revisor-de-prosa`, que vem no plugin. |
 | Codex | GPT-6.1 Sol, esforço médio | Papel `revisor-de-prosa`, copiado de `examples/codex-agents/`. |
 | Antigravity | Gemini 4 Hydrogen, esforço baixo | Worker do `swarm` criado com o modelo `Gemini 4 Hydrogen (Low)`. |
 | Outros | modelo da conversa | A revisão roda na própria conversa. |

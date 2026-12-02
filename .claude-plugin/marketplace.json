@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "humanizer",
+  "name": "humanizar-digilex",
   "owner": {
     "name": "spirla",
     "url": "https://github.com/spirla"
@@ -8,7 +8,7 @@
   "description": "Humanizer em português brasileiro para Claude Code.",
   "plugins": [
     {
-      "name": "humanizer",
+      "name": "humanizar-digilex",
       "source": "./",
       "description": "Corrige a prosa em português brasileiro com a menor alteração que resolva o problema por completo.",
       "license": "MIT",
