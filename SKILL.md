@@ -8,7 +8,7 @@ description: |
   Use também como etapa final de todo texto entregue como produto de um projeto.
 license: MIT
 metadata:
-  version: "4.5.1"
+  version: "4.5.2"
 ---
 
 # Humanizer em português brasileiro
@@ -19,7 +19,7 @@ Faça a menor alteração necessária para corrigir por completo o problema iden
 
 O modelo tende a escolher formulações que servem a muitos leitores e assuntos. Quem escreve para um leitor e um assunto específicos escolhe onde se deter, o que explicar e o que pode ficar implícito. A prosa mecânica costuma anunciar importância, aplicar o mesmo ritmo em série, inflar fatos, decorar títulos, carregar marcas da conversa ou repetir um contexto que o leitor já conhece.
 
-Os padrões estão agrupados por tipo. Os da seção A merecem atenção especial e podem justificar a edição quando uma ocorrência cumprir a função descrita. Um *sinal fraco isolado* pede outros indícios no mesmo trecho antes de motivar uma mudança. Contagens ajudam a localizar passagens. A leitura decide se há problema. A ocorrência isolada pode ficar, com razão específica. O padrão que se repete pelo texto se corrige até desaparecer.
+Os da seção A merecem atenção especial e podem justificar a edição quando uma ocorrência cumprir a função descrita. Um *sinal fraco isolado* pede outros indícios no mesmo trecho antes de motivar uma mudança. Contagens localizam passagens. A leitura mostra se há problema. A ocorrência isolada pode ficar, com razão específica. O padrão que se repete pelo texto se corrige até desaparecer.
 
 ## Escolha o percurso
 
@@ -29,7 +29,7 @@ Para um trecho ou arquivo curto, execute os quatro passos abaixo. Para livro, ap
 
 Se houver sistema de arquivos e Python, use [o controle de fases](scripts/fluxo.py). O comando `atual` identifica capítulo e ficha. `avancar FASE` exige os registros de todas as unidades. Em outro ambiente, reproduza a ordem e os mesmos critérios no mapa da conversa. Se um bloco chegar incompleto, preserve a posição e leia uma faixa menor. Na conferência e na remontagem, registre as pendências por unidade enquanto avança. Agrupe as correções antes de liberar a próxima fase.
 
-Na revisão orquestrada, cada despacho abrange uma única fase de uma única obra. Ao encerrar a fase, a coordenação confronta uma decisão com o trecho a que ela se refere e libera a próxima. Em execução contínua, faça a mesma verificação entre as fases, sem exigir uma mensagem do usuário. Se o contexto for interrompido, reabra a ficha e os trechos necessários. O registro de cobertura permite localizar a retomada. A qualidade se decide pela leitura e pelo confronto com o texto.
+Na revisão orquestrada, cada despacho abrange uma única fase de uma única obra. Ao encerrar a fase, a coordenação confronta uma decisão com o trecho a que ela se refere e libera a próxima. Em execução contínua, faça a mesma verificação entre as fases, sem exigir uma mensagem do usuário. Se o contexto for interrompido, reabra a ficha e os trechos necessários. O registro de cobertura permite localizar a retomada. A qualidade se mede pela leitura e pelo confronto com o texto.
 
 ## Como trabalhar em um trecho
 
@@ -79,7 +79,7 @@ Em agente próprio, a revisão usa Opus 5.5 com esforço baixo no Claude Code, G
 
 **Observe** construções como “não é só X, é Y”, “X, e não Y”, “não se confunde com”, “não se trata de X, mas de Y” e “isso não quer dizer X. Quer dizer Y”. O contraste pode atravessar duas frases. Observe também a negação que só insinua uma afirmação, como “não deixa de” e “não é incompatível”.
 
-**Como editar.** Afirme o ponto diretamente quando a primeira metade só preparar o efeito. Se o termo negado importa, afirme-o com “dispensa”, “sem” ou “se submete a”. Preserve a oposição que corrige um entendimento plausível, distingue situações reais ou define a consequência. Preserve a negativa que fixa falta de prova, ausência de requisito ou limite.
+**Como editar.** Afirme o ponto diretamente quando a primeira metade só preparar o efeito. Se o termo negado importa, afirme-o com “dispensa”, “sem” ou “se submete a”. Preserve a oposição que corrige um entendimento plausível, distingue situações reais ou fixa a consequência. Preserve a negativa que fixa falta de prova, ausência de requisito ou limite.
 
 **Antes**
 > A biblioteca não oferece apenas empréstimo de livros. Oferece empréstimo gratuito de livros.
@@ -133,7 +133,7 @@ Em agente próprio, a revisão usa Opus 5.5 com esforço baixo no Claude Code, G
 
 **Observe** respostas a uma crítica que ninguém fez, alternativas introduzidas só para serem rejeitadas e ressalvas que protegem quem escreve sem orientar o leitor, como “não se pretende esgotar o tema”, “não se desconhece que”, “salvo melhor juízo”, “ao que tudo indica” e “em princípio” sem exceção à vista, além do fecho “isso não significa que…”. Observe também a concessão que apenas atrasa a afirmação, como “é certo que… porém”.
 
-**Como editar.** Corte a defesa vazia. Preserve a objeção atribuída, a alternativa que o leitor precisa avaliar e a concessão que reconhece fato contrário ou delimita exceção. Preserve a negativa que define uma falta de prova, um limite ou uma condição. A ressalva que delimita entra uma vez, na frase que ela condiciona.
+**Como editar.** Corte a defesa vazia. Preserve a objeção atribuída, a alternativa que o leitor precisa avaliar e a concessão que reconhece fato contrário ou delimita exceção. Preserve a negativa que fixa uma falta de prova, um limite ou uma condição. A ressalva que delimita entra uma vez, na frase que ela condiciona.
 
 **Antes**
 > Ninguém está dizendo que o prazo seja injusto. O envio termina na sexta-feira.
@@ -148,7 +148,7 @@ Em agente próprio, a revisão usa Opus 5.5 com esforço baixo no Claude Code, G
 
 **Observe** a oração vaga pendurada numa afirmação forte. Ela aparece como anúncio de importância (“vale registrar”, “é importante notar”, “cumpre salientar”, “o ponto merece cuidado”), como negação que cala o que a coisa é e como rótulo de raridade (“pouco explorado”, “menos comentado”).
 
-**Como editar.** Aplique o teste de apagar. Retire a camada e deixe a afirmação abrir o trecho. Quando a ênfase fizer falta, nomeie quem formulou o ponto, onde ele está escrito e o que ele decide. Preserve a transição que entrega a substância na mesma frase.
+**Como editar.** Aplique o teste de apagar. Retire a camada e deixe a afirmação abrir o trecho. Quando a ênfase fizer falta, nomeie quem formulou o ponto, onde ele está escrito e o que ele resolve. Preserve a transição que entrega a substância na mesma frase.
 
 **Antes**
 > O contrato fixa multa de 10% por atraso, e esse dado não é detalhe lateral. A multa incide a partir do sexto dia.
@@ -266,7 +266,7 @@ Em agente próprio, a revisão usa Opus 5.5 com esforço baixo no Claude Code, G
 
 ### 15. Vocabulário recorrente de IA
 
-**Observe** acúmulos de palavras como “robusto”, “multifacetado”, “holístico”, “fundamental”, “desvendar”, “jornada” e “ecossistema”, além de fórmulas como “nesse sentido” quando aparecem por hábito. Entram no exame os adjetivos de ênfase (“vital”, “essencial”, “decisivo”, “abrangente”, “inovador”), os verbos e as molduras de propaganda (“mergulhar”, “navegar”, “alavancar”, “destravar”, “no cenário atual”), os substantivos decorativos (“universo”, “panorama”, “paradigma”, “mosaico”) e a palavra que vira tique por repetição (“o ponto”, “o quadro”, “na prática”, “próprio”).
+**Observe** acúmulos de palavras como “robusto”, “multifacetado”, “holístico”, “fundamental”, “desvendar”, “jornada” e “ecossistema”, além de fórmulas como “nesse sentido” quando aparecem por hábito. Entram no exame os adjetivos de ênfase (“vital”, “essencial”, “decisivo”, “abrangente”, “inovador”), os verbos e as molduras de propaganda (“mergulhar”, “navegar”, “alavancar”, “destravar”, “no cenário atual”), os substantivos decorativos (“universo”, “panorama”, “paradigma”, “mosaico”) e a palavra que vira tique por repetição (“o ponto”, “o quadro”, “na prática”, “próprio”) e “decide” ou “define” com sujeito abstrato (“a distinção decide casos”), verbos de pessoa, órgão ou norma.
 
 **Vetos.** “Crucial”, “em conclusão” e “em síntese” não entram na prosa própria. Em citação literal, título de fonte ou termo técnico, conserve o original.
 
@@ -486,4 +486,4 @@ Os padrões descrevem hábitos de escrita. Uma pessoa pode escolher qualquer uma
 
 ## Fontes
 
-Esta adaptação parte do [Humanizer v4.0.0](https://github.com/blader/humanizer/releases/tag/v4.0.0), de blader. O catálogo original usa o guia [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), mantido pelo [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup), e exemplos de revisão de prosa. Os exemplos desta edição foram escritos em português brasileiro.
+Esta adaptação parte do [Humanizer v4.0.0](https://github.com/blader/humanizer/releases/tag/v4.0.0), de blader. O catálogo original usa o guia [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), mantido pelo [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup), e exemplos de revisão de prosa.

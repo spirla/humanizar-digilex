@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.5.2
+
+O §15 inclui “decide” e “define” com sujeito abstrato, como em “a distinção decide casos”. Esses verbos cabem a pessoa, órgão ou norma, e nos demais casos o texto diz a relação real e varia o verbo. A própria skill deixou de usá-los assim em cinco frases.
+
 ## 4.5.1
 
 O §1 inclui “não se trata de X, mas de Y” e pede que o termo negado que importa vire afirmação, com “dispensa”, “sem” ou “se submete a”. O §5 inclui a ressalva que fecha o parágrafo com “isso não significa que…”. O §10 exclui da conta os dois-pontos de rótulo. Os dois-pontos que substituem um contraste, como em “X não basta: Y”, contam como o mesmo tique.
