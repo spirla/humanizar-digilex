@@ -8,7 +8,7 @@ description: |
   Use também como etapa final de todo texto entregue como produto de um projeto.
 license: MIT
 metadata:
-  version: "4.5.0"
+  version: "4.5.1"
 ---
 
 # Humanizer em português brasileiro
@@ -49,7 +49,7 @@ Na revisão orquestrada, cada despacho abrange uma única fase de uma única obr
 
 ### Corrigir sem mecanizar
 
-A correção nasce do sentido do parágrafo. Entenda o que ele afirma e então escreva. O mesmo defeito recebe soluções diferentes conforme o raciocínio de cada trecho. Sinônimo no lugar do termo técnico, inversão sem naturalidade e conectivo de enchimento pioram o texto. O sinal retirado continua sendo o mesmo tique quando volta como aposto em série, “isto é” ou “ou seja”. Depois de corrigir um padrão, releia o trecho com os vizinhos, porque a correção em série costuma criar o padrão seguinte.
+A correção nasce do sentido do parágrafo. Entenda o que ele afirma e então escreva. O mesmo defeito recebe soluções diferentes conforme o raciocínio de cada trecho. Sinônimo no lugar do termo técnico, inversão sem naturalidade e conectivo de enchimento pioram o texto. O sinal retirado continua sendo o mesmo tique quando volta como aposto em série, “isto é”, “ou seja” ou dois-pontos (“X não basta: Y”). Depois de corrigir um padrão, releia o trecho com os vizinhos, porque a correção em série costuma criar o padrão seguinte.
 
 ### Quando reescrever o bloco
 
@@ -77,9 +77,9 @@ Em agente próprio, a revisão usa Opus 5.5 com esforço baixo no Claude Code, G
 
 ### 1. Contraste de correção vazio
 
-**Observe** construções como “não é só X, é Y”, “X, e não Y”, “não se confunde com” e “isso não quer dizer X. Quer dizer Y”. O contraste pode atravessar duas frases. Observe também a negação que só insinua uma afirmação, como “não deixa de” e “não é incompatível”.
+**Observe** construções como “não é só X, é Y”, “X, e não Y”, “não se confunde com”, “não se trata de X, mas de Y” e “isso não quer dizer X. Quer dizer Y”. O contraste pode atravessar duas frases. Observe também a negação que só insinua uma afirmação, como “não deixa de” e “não é incompatível”.
 
-**Como editar.** Afirme o ponto diretamente quando a primeira metade só preparar o efeito. Se o termo negado importa, dê a ele uma frase própria e afirmativa. Preserve a oposição que corrige um entendimento plausível, distingue situações reais ou define a consequência. Preserve a negativa que fixa falta de prova, ausência de requisito ou limite.
+**Como editar.** Afirme o ponto diretamente quando a primeira metade só preparar o efeito. Se o termo negado importa, afirme-o com “dispensa”, “sem” ou “se submete a”. Preserve a oposição que corrige um entendimento plausível, distingue situações reais ou define a consequência. Preserve a negativa que fixa falta de prova, ausência de requisito ou limite.
 
 **Antes**
 > A biblioteca não oferece apenas empréstimo de livros. Oferece empréstimo gratuito de livros.
@@ -131,7 +131,7 @@ Em agente próprio, a revisão usa Opus 5.5 com esforço baixo no Claude Code, G
 
 ### 5. Resposta a objeção inexistente
 
-**Observe** respostas a uma crítica que ninguém fez, alternativas introduzidas só para serem rejeitadas e ressalvas que protegem quem escreve sem orientar o leitor, como “não se pretende esgotar o tema”, “não se desconhece que”, “salvo melhor juízo”, “ao que tudo indica” e “em princípio” sem exceção à vista. Observe também a concessão que apenas atrasa a afirmação, como “é certo que… porém”.
+**Observe** respostas a uma crítica que ninguém fez, alternativas introduzidas só para serem rejeitadas e ressalvas que protegem quem escreve sem orientar o leitor, como “não se pretende esgotar o tema”, “não se desconhece que”, “salvo melhor juízo”, “ao que tudo indica” e “em princípio” sem exceção à vista, além do fecho “isso não significa que…”. Observe também a concessão que apenas atrasa a afirmação, como “é certo que… porém”.
 
 **Como editar.** Corte a defesa vazia. Preserve a objeção atribuída, a alternativa que o leitor precisa avaliar e a concessão que reconhece fato contrário ou delimita exceção. Preserve a negativa que define uma falta de prova, um limite ou uma condição. A ressalva que delimita entra uma vez, na frase que ela condiciona.
 
@@ -198,7 +198,7 @@ Em agente próprio, a revisão usa Opus 5.5 com esforço baixo no Claude Code, G
 
 **Observe** travessões usados em série para suspense, explicação ou reforço e dois-pontos que anunciam a frase seguinte para lhe dar peso, como em “a consequência é clara: …”. São sintomas os dois-pontos depois de substantivo abstrato ou entre duas orações completas, dois pares de travessões no mesmo parágrafo e o travessão que repete a ideia com outras palavras.
 
-**Régua.** Mais de um desses sinais retóricos a cada três parágrafos, ou os dois no mesmo parágrafo, pede a reescrita do trecho. Ficam fora da conta os dois-pontos de citação, enumeração ou fala e o travessão de diálogo, de aposto ou de inciso curto.
+**Régua.** Mais de um desses sinais retóricos a cada três parágrafos, ou os dois no mesmo parágrafo, pede a reescrita do trecho. Ficam fora da conta os dois-pontos de citação, enumeração, rótulo ou fala e o travessão de diálogo, de aposto ou de inciso curto.
 
 **Como editar.** Use um período, uma oração ou um conectivo que exprima a relação. O ponto final resolve a maior parte dos casos. Preserve a pontuação deliberada da amostra. Um travessão é um *sinal fraco isolado*.
 

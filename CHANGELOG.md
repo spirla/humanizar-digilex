@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.5.1
+
+O §1 inclui “não se trata de X, mas de Y” e pede que o termo negado que importa vire afirmação, com “dispensa”, “sem” ou “se submete a”. O §5 inclui a ressalva que fecha o parágrafo com “isso não significa que…”. O §10 exclui da conta os dois-pontos de rótulo. Os dois-pontos que substituem um contraste, como em “X não basta: Y”, contam como o mesmo tique.
+
 ## 4.5.0
 
 O plugin e o repositório passam a se chamar `humanizar-digilex` (`spirla/humanizar-digilex`). A skill continua `humanizer`, e o agente do Claude Code passa a `humanizar-digilex:revisor-de-prosa`. Quem tinha o plugin `humanizer` instalado remove o antigo e instala o novo.
